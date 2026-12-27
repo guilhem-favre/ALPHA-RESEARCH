@@ -1,0 +1,10 @@
+{
+    "sessions": {
+        "default": "desktop.workspace",
+        "desktop": {
+            "workspace": {
+                "app-key": "9d008c90a9024d458044e28f3153aa3e6c3ecfbf"
+            }
+        }
+    }
+}
